@@ -23,7 +23,7 @@ Focado em desenvolvimento de software
 ---
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Thiago2704&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Thiago2704&show_icons=true&theme=tokyonight" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiago2704&layout=compact&theme=tokyonight" />
 </p>
 
